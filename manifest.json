@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GUL - Quick Dashboard",
+  "version": "1.0",
+  "description": "A beautiful and high-quality dashboard for your new tab.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "author": "Your Name"
+}
